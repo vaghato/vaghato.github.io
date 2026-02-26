@@ -103,6 +103,51 @@
 
 
           <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+
+
+            <tr>
+              <td style="padding:20px;width:25%;vertical-align:middle">
+                <div class="one">
+                  <video id="stride_teaser_video" width="200" height="150" muted autoplay loop playsinline preload="metadata" style="object-fit:cover; border-radius:6px;">
+                    <source src="images/STRiDE_teaser.webm" type="video/webm">
+                    Your browser does not support the video tag.
+                  </video>
+                </div>
+                <script type="text/javascript">
+                  (function () {
+                    const v = document.getElementById('stride_teaser_video');
+                    function setStrideSpeed() {
+                      try { v.playbackRate = 3.0; } catch (e) {}
+                    }
+                    if (v) {
+                      v.addEventListener('loadedmetadata', setStrideSpeed);
+                      v.addEventListener('play', setStrideSpeed);
+                      setStrideSpeed();
+                    }
+                  })();
+                </script>
+              </td>
+              <td style="padding:20px;width:75%;vertical-align:middle">
+                <a href="https://proceedings.mlr.press/v283/chatzipantazis25a.html">
+                <span class="papertitle">STRiDE: State-space Riemannian Diffusion for Equivariant Planning</span>
+                </a>
+                <br>
+                <strong>Evangelos Chatzipantazis*</strong>,
+                <a href="https://scholar.google.com/citations?user=lEGbiOMAAAAJ&hl=en">Nishanth Rao*</a>,
+                <a href="https://www.cis.upenn.edu/~kostas/">Kostas Daniilidis</a>
+                <br>
+                <em>Learning for Dynamics &amp; Control Conference (L4DC)</em>, 2025
+                <br>
+                <a href="https://proceedings.mlr.press/v283/chatzipantazis25a.html">PMLR</a>
+                <br>
+                <p></p>
+                <p>
+                  STRiDE is a diffusion-based motion planning framework that operates directly on the state-space manifold, enabling
+                  geometry-aware and equivariant planning. The method leverages Riemannian structure to produce plans that are consistent
+                  with the underlying symmetries of the system, improving robustness and generalization across transformed task instances.
+                </p>
+              </td>
+            </tr>
             
             <tr onmouseout="eqcr_stop()" onmouseover="eqcr_start()">
               <td style="padding:20px;width:25%;vertical-align:middle">
