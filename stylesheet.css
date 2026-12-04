@@ -109,124 +109,27 @@ h2 {
   font-size: 32px;
 }
 
-.site {
-  max-width: 800px;
-  margin: 0 auto;
-  padding: 32px 20px 20px;
-  line-height: 1.5;
+.one {
+  width: 160px;
+  height: 160px;
+  position: relative;
 }
 
-.profile {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 180px;
-  gap: 28px;
-  align-items: start;
+.two {
+  width: 160px;
+  height: 160px;
+  position: absolute;
+  transition: opacity .2s ease-in-out;
+  -moz-transition: opacity .2s ease-in-out;
+  -webkit-transition: opacity .2s ease-in-out;
 }
 
-.profile .name {
-  padding: 0;
-  line-height: 1.2;
+.fade {
+  transition: opacity .2s ease-in-out;
+  -moz-transition: opacity .2s ease-in-out;
+  -webkit-transition: opacity .2s ease-in-out;
 }
 
-.profile-photo {
-  display: block;
-  width: min(100%, 180px);
-}
-
-.profile-photo img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 50%;
-}
-
-.contact-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px 16px;
-}
-
-.site-section {
-  margin-top: 32px;
-}
-
-.site-section h2 {
-  padding-bottom: 6px;
-  border-bottom: 1px solid #ddd;
-}
-
-.entry {
-  display: grid;
-  grid-template-columns: 200px minmax(0, 1fr);
-  align-items: start;
-  gap: 20px;
-  padding: 16px 0;
-}
-
-.entry + .entry {
-  border-top: 1px solid #eee;
-}
-
-.entry-text {
-  display: block;
-}
-
-.entry-media {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: min(100%, 200px);
-  aspect-ratio: 4 / 3;
-  background: #f7f7f7;
-  border-radius: 6px;
-  overflow: hidden;
-}
-
-.entry-media img,
-.entry-media video {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-}
-
-.entry-content p {
-  margin: 6px 0 0;
-}
-
-.entry-content ul {
-  margin: 6px 0 0;
-  padding-left: 20px;
-}
-
-.site footer {
-  margin-top: 24px;
-  text-align: right;
-}
-
-.site footer,
-.site footer a {
-  font-size: 12px;
-}
-
-@media (max-width: 600px) {
-  .site {
-    padding: 22px 16px 16px;
-  }
-
-  .profile,
-  .entry {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 12px;
-  }
-
-  .profile-photo {
-    grid-row: 1;
-    width: 120px;
-  }
-}
-
-.award a {
-  color: #b22323;
-  text-decoration: underline;
+span.highlight {
+  background-color: #ffffd0;
 }
